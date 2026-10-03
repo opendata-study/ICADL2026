@@ -1,0 +1,6 @@
+﻿Variable,Column,Reference_level,Reference_name,n_in_reference,n_levels_total,n_dummies_in_model,consistent_with_sorted_first
+Journal venue,pmc_journal,Heliyon,,14492,10,9,True
+Publication year,analysis_year,2010,,5,14,13,True
+Article type,article_type,article,,434661,11,10,True
+First-author country,FirstCountry_Group,AU,Australia,10019,16,15,True
+Research concept,Concept_1_Group,Artificial intelligence,,1028,16,15,True
